@@ -28,7 +28,7 @@ const vivaan = {
   education: "B.Tech IT @ GTBIT (GGSIPU)",
   location: "Delhi, India",
   cgpa: "9.05/10",
-  leetcodeContestRating: 1716,
+  leetcodePeakRating: 1726,
   focus: ["Full-stack engineering", "Backend development", "System design"],
   openSource: "17+ merged PRs in Winter of Code Social",
   exploring: "Practical applications of AI",
@@ -201,7 +201,7 @@ An AI-powered tool that analyzes PDF resumes and generates structured, role-awar
 | **1st Prize** | **Top 10** finalist | **Top 10** finalist | **Top 15** of 150 teams |
 
 <a href="https://leetcode.com/u/vivaan2005/">
-  <img src="https://leetcard.jacoblin.cool/vivaan2005?theme=nord&font=Fira%20Code&ext=contest" alt="LeetCode statistics" />
+  <img src="./snow-leetcode.svg" alt="LeetCode: 711 solved, peak contest rating 1726" width="80%" />
 </a>
 
 </div>
