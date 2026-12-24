@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,100:38BDF8&text=Vivaan%20Garg&fontAlignY=38&fontSize=46&fontColor=ffffff&animation=fadeIn" alt="Vivaan Garg" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,100:38BDF8&text=Vivaan%20Garg&fontAlignY=38&fontSize=46&fontColor=ffffff&animation=fadeIn" alt="Vivaan Garg" width="100%" />
 
-# Vivaan Garg
-
-### Full-Stack Developer · AI Enthusiast · Problem Solver
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;AI+Enthusiast;Problem+Solver;I+build+things+for+the+web" alt="Full-Stack Developer, AI Enthusiast, Problem Solver" />
 
 I build useful web products, dependable backends, and AI-powered experiences.
 
@@ -16,68 +14,72 @@ I build useful web products, dependable backends, and AI-powered experiences.
 
 <img src="https://komarev.com/ghpvc/?username=vivaangarg2005&style=flat-square&color=38BDF8&label=PROFILE+VIEWS" alt="Profile views" />
 
+**[🚀 Projects](#-featured-projects)** &nbsp;•&nbsp; **[🧰 Stack](#-tech-stack)** &nbsp;•&nbsp; **[🏆 Wins](#-achievements)** &nbsp;•&nbsp; **[🤝 Connect](#-lets-connect)**
+
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About Me
 
-I'm **Vivaan Garg**, an Information Technology undergraduate at **Guru Tegh Bahadur Institute of Technology (GGSIPU)**. I enjoy building full-stack products, designing dependable backend systems, and exploring practical applications of AI.
-
-| | |
-|---|---|
-| 🎓 **Education** | B.Tech in Information Technology · GTBIT (GGSIPU) |
-| 📍 **Location** | Delhi, India |
-| 📊 **CGPA** | 9.05/10 |
-| 🧠 **LeetCode contest rating** | 1716 |
-| 🎯 **Current focus** | Full-stack engineering, backend development, system design |
+```ts
+const vivaan = {
+  role: "Full-Stack Developer",
+  education: "B.Tech IT @ GTBIT (GGSIPU)",
+  location: "Delhi, India",
+  cgpa: "9.05/10",
+  leetcodeContestRating: 1716,
+  focus: ["Full-stack engineering", "Backend development", "System design"],
+  exploring: "Practical applications of AI",
+};
+```
 
 ## 🧰 Tech Stack
 
+<div align="center">
+
 **Languages**
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+<img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,mysql" alt="C, C++, Python, JavaScript, TypeScript, SQL" />
 
 **Frontend**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite" alt="React, Next.js, HTML5, CSS3, Tailwind CSS, Vite" />
 
 **Backend, Databases & Tools**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,git,github,postman" alt="Node.js, Express.js, MongoDB, MySQL, Git, GitHub, Postman" />
 
-**Core concepts:** Data Structures & Algorithms, OOP, Operating Systems, DBMS, Computer Networks, REST APIs, JWT authentication, and HttpOnly cookies.
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+
+</div>
+
+**Core concepts:** `DSA` `OOP` `Operating Systems` `DBMS` `Computer Networks` `REST APIs` `JWT` `HttpOnly Cookies`
 
 ---
 
 ## 🚀 Featured Projects
 
-### TraceFlow — Behavioral Analytics & Spatial Intelligence
+### 🔥 TraceFlow — Behavioral Analytics & Spatial Intelligence
 
 <div align="center">
-  <img src="./TraceFlow.png" alt="TraceFlow project preview" width="92%" />
+  <a href="https://trace-flow-self.vercel.app/"><img src="./TraceFlow.png" alt="TraceFlow project preview" width="92%" /></a>
 </div>
 
 **React 19 · Vite · Node.js · Express · MongoDB Atlas · Vanilla JavaScript SDK**
 
-An open-source analytics platform inspired by tools like Hotjar and Microsoft Clarity. TraceFlow captures visitor interactions, reconstructs user journeys, and visualizes click activity as heatmaps over webpage previews.
+An open-source analytics platform inspired by tools like Hotjar and Microsoft Clarity. It captures visitor interactions, reconstructs user journeys, and turns clicks into heatmaps over webpage previews.
+
+```mermaid
+flowchart LR
+    A[🖱️ Visitor] --> B[tracker.js<br/>sanitizes + batches]
+    B -->|sendBeacon / fetch| C[Express API<br/>Render]
+    C --> D[(MongoDB Atlas)]
+    D --> E[📊 Dashboard<br/>heatmaps + journeys]
+```
+
+<details>
+<summary><b>✨ See what's under the hood</b></summary>
 
 - **Lightweight tracking SDK:** A zero-dependency `tracker.js` script under 4 KB minified, designed to capture page views and clicks with minimal integration.
 - **Responsive spatial analytics:** Stores pixel coordinates and viewport-relative percentages so interaction hotspots can be interpreted across screen sizes.
@@ -88,43 +90,55 @@ An open-source analytics platform inspired by tools like Hotjar and Microsoft Cl
 - **Two dashboard modes:** Store Owner summaries for business insights and Technical views for event telemetry and debugging.
 - **Testing & deployment:** Reports 13/13 passing API integration tests; frontend and storefront on Vercel, ingestion API on Render, and data stored in MongoDB Atlas.
 
+</details>
+
 [![Live Demo](https://img.shields.io/badge/Live_Demo-16A34A?style=for-the-badge&logo=vercel&logoColor=white)](https://trace-flow-self.vercel.app/)
 
 ---
 
-### The Anvor — Full-Stack E-Commerce Platform
+### 🛍️ The Anvor — Full-Stack E-Commerce Platform
 
 <div align="center">
-  <img src="./The-Anvor.png" alt="The Anvor project preview" width="92%" />
+  <a href="https://the-anvor.vercel.app/"><img src="./The-Anvor.png" alt="The Anvor project preview" width="92%" /></a>
 </div>
 
 **Next.js · TypeScript · Node.js · Express.js · MongoDB**
 
-A full-stack shopping platform with product discovery, secure authentication, and a persistent cart experience.
+A full-stack shopping platform with product discovery, secure authentication, and a persistent cart.
+
+<details>
+<summary><b>✨ See what's under the hood</b></summary>
 
 - Product browsing with filtering, pagination, and dedicated product detail pages.
 - Password- and OTP-based authentication using HttpOnly JWT cookies.
 - Guest cart support with automatic merging into persistent MongoDB carts after sign-in.
 - Atomic cart updates designed to maintain consistency during concurrent operations.
 
+</details>
+
 [![Live Demo](https://img.shields.io/badge/Live_Demo-16A34A?style=for-the-badge&logo=vercel&logoColor=white)](https://the-anvor.vercel.app/)
 
 ---
 
-### AI Resume Analyzer
+### 🤖 AI Resume Analyzer
 
 <div align="center">
-  <img src="./RA.png" alt="AI Resume Analyzer project preview" width="92%" />
+  <a href="https://resume-analyzer-vg.vercel.app/"><img src="./RA.png" alt="AI Resume Analyzer project preview" width="92%" /></a>
 </div>
 
 **React · Tailwind CSS · Node.js · Express.js · Google Gemini API**
 
 An AI-powered tool that analyzes PDF resumes and generates structured, role-aware feedback.
 
+<details>
+<summary><b>✨ See what's under the hood</b></summary>
+
 - Identifies strengths, improvement areas, and personalized skill recommendations.
 - Uses Google Gemini for contextual resume analysis and actionable suggestions.
 - Processes PDFs in memory with Multer Memory Storage.
 - Uses IP-based rate limiting to help protect the API from abuse.
+
+</details>
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-16A34A?style=for-the-badge&logo=vercel&logoColor=white)](https://resume-analyzer-vg.vercel.app/)
 
@@ -132,11 +146,17 @@ An AI-powered tool that analyzes PDF resumes and generates structured, role-awar
 
 ## 🏆 Achievements
 
-- 🥇 **1st Prize** — Debug Run competition
-- 🏅 **QubitX** — Top 10 finalist
-- 🏅 **MatheThon** — Hackathon finalist
-- 🏅 **Nexathon** — Top 15 among 150 teams
-- 🧠 **LeetCode** — 1716 contest rating
+<div align="center">
+
+| 🥇 Debug Run | 🏅 QubitX | 🏅 MatheThon | 🏅 Nexathon |
+|:---:|:---:|:---:|:---:|
+| **1st Prize** | **Top 10** finalist | Hackathon **finalist** | **Top 15** of 150 teams |
+
+<a href="https://leetcode.com/u/vivaan2005/">
+  <img src="https://leetcard.jacoblin.cool/vivaan2005?theme=nord&font=Fira%20Code&ext=contest" alt="LeetCode statistics" />
+</a>
+
+</div>
 
 ## 📈 GitHub Analytics
 
@@ -151,16 +171,16 @@ An AI-powered tool that analyzes PDF resumes and generates structured, role-awar
 
 ## 🤝 Let's Connect
 
-I'm always happy to connect about full-stack development, backend engineering, AI projects, and hackathons.
-
 <div align="center">
+
+I'm always happy to talk full-stack development, backend engineering, AI projects, and hackathons.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://vivaangarg.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vivaangarg2005)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vivaangarg2005@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:38BDF8,100:0F172A" alt="" />
-
 *Thanks for visiting — let's build something useful.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:38BDF8,100:0F172A" alt="" width="100%" />
 
 </div>
