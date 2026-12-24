@@ -13,8 +13,13 @@ I build useful web products, dependable backends, and AI-powered experiences.
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vivaangarg2005@gmail.com)
  
 <img src="https://komarev.com/ghpvc/?username=vivaangarg2005&style=flat-square&color=7DD3FC&label=PROFILE+VIEWS" alt="Profile views" />
- 
-**[⛄ Experience](#-experience)** &nbsp;•&nbsp; **[🎿 Projects](#-featured-projects)** &nbsp;•&nbsp; **[🧊 Stack](#-tech-stack)** &nbsp;•&nbsp; **[🏆 Wins](#-achievements)** &nbsp;•&nbsp; **[🤝 Connect](#-lets-connect)** 
+<p align="center">
+  <a href="#experience">⛄ Experience</a> •
+  <a href="#projects">🎿 Projects</a> •
+  <a href="#tech-stack">🧊 Stack</a> •
+  <a href="#achievements">🏆 Wins</a> •
+  <a href="#connect">🤝 Connect</a>
+</p>
 </div>
  
 <img src="./snow-divider.svg" alt="" width="100%" />
