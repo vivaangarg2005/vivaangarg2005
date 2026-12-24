@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,100:38BDF8&text=Vivaan%20Garg&fontAlignY=38&fontSize=46&fontColor=ffffff&animation=fadeIn" alt="Vivaan Garg" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;AI+Enthusiast;Problem+Solver;I+build+things+for+the+web" alt="Full-Stack Developer, AI Enthusiast, Problem Solver" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;AI+Enthusiast;Problem+Solver;Open+Source+Contributor;17%2B+merged+PRs+in+WoCS" alt="Full-Stack Developer, AI Enthusiast, Problem Solver" />
 
 I build useful web products, dependable backends, and AI-powered experiences.
 
@@ -14,7 +14,7 @@ I build useful web products, dependable backends, and AI-powered experiences.
 
 <img src="https://komarev.com/ghpvc/?username=vivaangarg2005&style=flat-square&color=38BDF8&label=PROFILE+VIEWS" alt="Profile views" />
 
-**[🚀 Projects](#-featured-projects)** &nbsp;•&nbsp; **[🧰 Stack](#-tech-stack)** &nbsp;•&nbsp; **[🏆 Wins](#-achievements)** &nbsp;•&nbsp; **[🤝 Connect](#-lets-connect)**
+**[💼 Experience](#-experience)** &nbsp;•&nbsp; **[🚀 Projects](#-featured-projects)** &nbsp;•&nbsp; **[🧰 Stack](#-tech-stack)** &nbsp;•&nbsp; **[🏆 Wins](#-achievements)** &nbsp;•&nbsp; **[🤝 Connect](#-lets-connect)**
 
 </div>
 
@@ -30,9 +30,27 @@ const vivaan = {
   cgpa: "9.05/10",
   leetcodeContestRating: 1716,
   focus: ["Full-stack engineering", "Backend development", "System design"],
+  openSource: "17+ merged PRs in Winter of Code Social",
   exploring: "Practical applications of AI",
 };
 ```
+
+## 💼 Experience
+
+### 🌐 Open Source Contributor · Winter of Code Social
+`Nov 2026 – Present` &nbsp; ![Merged PRs](https://img.shields.io/badge/Merged_PRs-17%2B-38BDF8?style=flat-square)
+
+- Resolved Level 1, 2 and 3 issues, fixing bugs in semantic matching, PDF processing, API error handling and backend workflows.
+- Improved security and reliability through authorization fixes, input validation and edge-case handling.
+- Worked with maintainers through code reviews and Git-based workflows.
+
+### ☁️ GenAI & Cloud Computing Intern · IBM SkillsBuild
+`Jun 2026 – Jul 2026`
+
+- Built an AI Code Refiner with generative AI and prompt engineering to improve code readability and structure.
+- Integrated AI features through APIs and deployed the app on AWS Elastic Beanstalk.
+
+---
 
 ## 🧰 Tech Stack
 
@@ -48,17 +66,43 @@ const vivaan = {
 
 **Backend, Databases & Tools**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,git,github,postman" alt="Node.js, Express.js, MongoDB, MySQL, Git, GitHub, Postman" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,git,github,postman,docker,aws,vercel,vscode" alt="Node.js, Express.js, MongoDB, MySQL, Git, GitHub, Postman, Docker, AWS, Vercel, VS Code" />
 
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white)
 
 </div>
 
-**Core concepts:** `DSA` `OOP` `Operating Systems` `DBMS` `Computer Networks` `REST APIs` `JWT` `HttpOnly Cookies`
+**Core concepts:** `DSA` `OOP` `Operating Systems` `DBMS` `Computer Networks` `REST APIs` `JWT` `HttpOnly Cookies` `Software Engineering`
 
 ---
 
 ## 🚀 Featured Projects
+
+### ⚡ AI Code Refiner — AI Coding Workbench
+
+<div align="center">
+  <a href="http://ai-code-refiner-env.eba-miqcxvnt.ap-south-1.elasticbeanstalk.com/"><img src="./AI-Code-Refiner.png" alt="AI Code Refiner workbench showing a complexity analysis" width="92%" /></a>
+</div>
+
+**React · Node.js · Express.js · Gemini 2.5 Flash · SSE · Docker · AWS**
+
+A split-pane workbench that explains, refactors, debugs, tests, analyzes and translates code, with responses streamed in real time.
+
+<details>
+<summary><b>✨ See what's under the hood</b></summary>
+
+- **Live streaming:** Gemini 2.5 Flash output arrives through Server-Sent Events.
+- **Static pre-analysis:** Checks lines of code, cyclomatic complexity and security rules.
+- **Guardrails:** Dual-layer prompt protection.
+- **Visual diff:** Line-by-line comparison with `.patch` export.
+- **Deployment:** Containerized with Docker and hosted on AWS Elastic Beanstalk.
+
+</details>
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-16A34A?style=for-the-badge&logo=amazonwebservices&logoColor=white)](http://ai-code-refiner-env.eba-miqcxvnt.ap-south-1.elasticbeanstalk.com/) [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vivaangarg2005/AI-Code-Refiner)
+
+---
 
 ### 🔥 TraceFlow — Behavioral Analytics & Spatial Intelligence
 
@@ -85,6 +129,7 @@ flowchart LR
 - **Responsive spatial analytics:** Stores pixel coordinates and viewport-relative percentages so interaction hotspots can be interpreted across screen sizes.
 - **Privacy-aware collection:** Sanitizes sensitive text and likely PII on the client before events are sent to the API.
 - **Reliable event delivery:** Batches events and uses `navigator.sendBeacon()` with a `fetch` keepalive fallback for navigation-sensitive interactions.
+- **Fast analytics:** Optimized MongoDB aggregation pipelines, targeting sub-100 ms execution.
 - **Session journeys:** Reconstructs chronological visitor timelines with page transitions, click targets, and relative event times.
 - **Three heatmap views:** Thermal glow, a 10×10 density grid, and interactive pins, with desktop, tablet, and mobile viewport presets.
 - **Two dashboard modes:** Store Owner summaries for business insights and Technical views for event telemetry and debugging.
@@ -92,7 +137,7 @@ flowchart LR
 
 </details>
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-16A34A?style=for-the-badge&logo=vercel&logoColor=white)](https://trace-flow-self.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-16A34A?style=for-the-badge&logo=vercel&logoColor=white)](https://trace-flow-self.vercel.app/) [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vivaangarg2005/TraceFlow)
 
 ---
 
@@ -102,21 +147,24 @@ flowchart LR
   <a href="https://the-anvor.vercel.app/"><img src="./The-Anvor.png" alt="The Anvor project preview" width="92%" /></a>
 </div>
 
-**Next.js · TypeScript · Node.js · Express.js · MongoDB**
+**Next.js · TypeScript · Node.js · Express.js · MongoDB · Razorpay**
 
-A full-stack shopping platform with product discovery, secure authentication, and a persistent cart.
+A full-stack shopping platform with product discovery, secure checkout, and a persistent cart.
 
 <details>
 <summary><b>✨ See what's under the hood</b></summary>
 
 - Product browsing with filtering, pagination, and dedicated product detail pages.
-- Password- and OTP-based authentication using HttpOnly JWT cookies.
+- Password and passwordless OTP sign-in using HttpOnly JWT cookies.
+- Razorpay checkout with payment signature verification.
+- Atomic inventory reservations to prevent overselling under concurrent requests.
+- Server-authoritative pricing and immutable order snapshots.
 - Guest cart support with automatic merging into persistent MongoDB carts after sign-in.
 - Atomic cart updates designed to maintain consistency during concurrent operations.
 
 </details>
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-16A34A?style=for-the-badge&logo=vercel&logoColor=white)](https://the-anvor.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-16A34A?style=for-the-badge&logo=vercel&logoColor=white)](https://the-anvor.vercel.app/) [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vivaangarg2005/The-Anvor)
 
 ---
 
@@ -148,9 +196,9 @@ An AI-powered tool that analyzes PDF resumes and generates structured, role-awar
 
 <div align="center">
 
-| 🥇 Debug Run | 🏅 QubitX | 🏅 MatheThon | 🏅 Nexathon |
+| 🥇 Debug & Run | 🏅 QubitX | 🏅 MatheThon | 🏅 Nexathon |
 |:---:|:---:|:---:|:---:|
-| **1st Prize** | **Top 10** finalist | Hackathon **finalist** | **Top 15** of 150 teams |
+| **1st Prize** | **Top 10** finalist | **Top 10** finalist | **Top 15** of 150 teams |
 
 <a href="https://leetcode.com/u/vivaan2005/">
   <img src="https://leetcard.jacoblin.cool/vivaan2005?theme=nord&font=Fira%20Code&ext=contest" alt="LeetCode statistics" />
@@ -175,7 +223,7 @@ An AI-powered tool that analyzes PDF resumes and generates structured, role-awar
 
 I'm always happy to talk full-stack development, backend engineering, AI projects, and hackathons.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://vivaangarg.netlify.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://vivaangarg.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vivaangarg2005)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vivaangarg2005@gmail.com)
 
