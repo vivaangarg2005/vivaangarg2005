@@ -14,7 +14,7 @@ I build useful web products, dependable backends, and AI-powered experiences.
 
 <img src="https://komarev.com/ghpvc/?username=vivaangarg2005&style=flat-square&color=7DD3FC&label=PROFILE+VIEWS" alt="Profile views" />
 
-**[⛄ Experience](#-experience)** &nbsp;•&nbsp; **[🎿 Projects](#-featured-projects)** &nbsp;•&nbsp; **[🧊 Stack](#-tech-stack)** &nbsp;•&nbsp; **[🏆 Wins](#-achievements)** &nbsp;•&nbsp; **[🤝 Connect](#-lets-connect)**
+**[⛄ Experience](#user-content--experience)** &nbsp;•&nbsp; **[🎿 Projects](#user-content--featured-projects)** &nbsp;•&nbsp; **[🧊 Stack](#user-content--tech-stack)** &nbsp;•&nbsp; **[🏆 Wins](#user-content--achievements)** &nbsp;•&nbsp; **[🤝 Connect](#user-content--lets-connect)**
 
 </div>
 
