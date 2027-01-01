@@ -210,7 +210,7 @@ An AI-powered tool that analyzes PDF resumes and generates structured, role-awar
 | **1st Prize** | **Top 10** finalist | **Top 10** finalist | **Top 15** of 150 teams |
  
 <a href="https://leetcode.com/u/vivaan2005/">
-  <img src="./snow-leetcode.svg" alt="LeetCode: 711 solved, peak contest rating 1726" width="80%" />
+  <img src="./leetcode.svg" alt="LeetCode: 711 solved, peak contest rating 1726" width="80%" />
 </a>
  
 </div>
